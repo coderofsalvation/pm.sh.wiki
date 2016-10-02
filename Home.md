@@ -1,0 +1,2 @@
+* [Application Definitions howto](https://github.com/coderofsalvation/pm.sh/blob/master/doc/application-definition.md)
+* [OSX users](https://github.com/coderofsalvation/pm.sh/blob/master/doc/OSX.md)
